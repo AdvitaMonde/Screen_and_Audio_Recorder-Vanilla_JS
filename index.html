@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+</head>
+<body>
+    <div class="container">
+
+        <div class="div1">
+         <div class="pc">  
+            <i class="ri-computer-line"></i>
+         </div>
+         <h1>Screen Recorder</h1>
+         <h4>Record Your Screen and Audio</h4>
+       </div>
+
+       <div class="div2">
+        <button id="start" class="button">
+            <i class="ri-stop-circle-line"></i>
+            Start Recording
+        </button>
+        <button id="pause" class="button">
+            <i class="ri-pause-circle-line"></i>
+            Pause
+        </button>
+        <button id="resume" class="button">
+            <i class="ri-play-circle-line"></i>
+            Resume
+        </button>
+        <button id="stop" class="button">
+            <i class="ri-stop-circle-line"></i>
+            Stop
+        </button>
+       </div>
+
+       <div class="div3">
+        <h4>Video Preview</h4>
+        <!-- <div class="screen"></div> -->
+         <!-- <video controls autoplay muted></video> -->
+
+         <video id="preview" controls></video>
+
+         <br>
+
+         <button id="download" class="button">
+            <i class="ri-video-download-line"></i>
+            Download Recording
+         </button>
+       </div>
+
+    </div>
+    <script src="script.js"></script> 
+</body>
+</html>
